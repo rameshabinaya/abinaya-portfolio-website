@@ -1,0 +1,5 @@
+# Exclude non-site inputs and IDE metadata from deployments
+my_input_context/
+.trae/
+README*
+*.log

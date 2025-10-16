@@ -1,0 +1,35 @@
+user: can you suggest project_rules.md for web app?
+
+user: i dont see all user prompts in prompts.txt fix that
+
+user: extract certifications from this and put into certifications file
+
+user: `https://www.linkedin.com/in/abinayaramesh5/` extract certifications from this and put into certifications file
+
+user: AI Python for Beginners: Basics of AI Python CodingAI Python for Beginners: Basics of AI Python Coding 
+ DeepLearning.AIDeepLearning.AIIssued Aug 2024Issued Aug 2024 
+ Show credential 
+ Skills:  Python (Programming Language) Skills:  Python (Programming Language) 
+ YouScience Java Programming CertificationYouScience Java Programming Certification 
+ YouScienceYouScienceIssued May 2023Issued May 2023 
+ Skills:  Java Skills:  Java 
+ DTCC 2DTCC 2 
+ Girls Who CodeGirls Who CodeIssued Jul 2022Issued Jul 2022Credential ID a81478fb-3607-444a-a4cb-749ca1ef3dccCredential ID a81478fb-3607-444a-a4cb-749ca1ef3dcc 
+ Show credential
+
+user: add all this to resume file
+user: use this as profile photo
+
+user: add this too and create a description for what i did in the internship Tristha Global Pvt. Ltd. logo 
+ Software Quality Assurance Intern 
+ Software Quality Assurance Intern 
+ Tristha Global Pvt. Ltd. · Part-timeTristha Global Pvt. Ltd. · Part-time 
+ Apr 2025 - Present · 7 mosApr 2025 to Present · 7 mos 
+ Remote
+
+user: use profile-photo.jpg as the profile photo
+user: i dont see the image
+user: still not there!
+user: retry
+
+user: Utilize all content from the folder `/Users/abbyramesh/abinaya-portfolio-website/my_input_context`  to construct a professional portfolio website. The website should effectively showcase work samples, skills, and professional achievements while maintaining a clean, modern design. Ensure the implementation is responsive across devices and optimized for performance.

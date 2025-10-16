@@ -1,0 +1,21 @@
+# OS files
+.DS_Store
+
+# IDE/Tooling
+.trae/
+.vercel/
+*.log
+
+# Environment files
+.env*
+
+# Build outputs (if added later)
+dist/
+.next/
+out/
+
+# Dependencies (if you add tooling later)
+node_modules/
+
+# Do not publish personal input context
+my_input_context/
